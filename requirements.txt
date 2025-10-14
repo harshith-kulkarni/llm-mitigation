@@ -1,0 +1,12 @@
+flask==3.0.0
+pyngrok==7.0.5
+torch>=2.6.0
+torchvision>=0.19.0
+facenet-pytorch==2.5.3
+transformers>=4.37.0
+tqdm>=4.66.1
+opencv-python>=4.9.0.80
+numpy>=1.26.3
+pillow>=10.2.0
+requests>=2.31.0
+matplotlib>=3.7.0
