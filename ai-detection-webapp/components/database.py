@@ -13,7 +13,7 @@ import secrets
 from dotenv import load_dotenv
 
 # Load environment variables
-load_dotenv()
+load_dotenv('.env.local')  # Specify the .env.local file
 
 class DatabaseManager:
     """MongoDB database manager for AI Detection Platform"""
@@ -31,6 +31,12 @@ class DatabaseManager:
         try:
             # Get MongoDB URI from environment or use default
             mongodb_uri = os.getenv('MONGODB_URI', 'mongodb://localhost:27017/')
+            
+            # Debug: Print the URI being used (hide password for security)
+            if 'mongodb+srv://' in mongodb_uri:
+                print("🔗 Connecting to MongoDB Atlas...")
+            else:
+                print(f"🔗 Connecting to MongoDB at: {mongodb_uri}")
             
             # Connect to MongoDB
             self.client = MongoClient(mongodb_uri)

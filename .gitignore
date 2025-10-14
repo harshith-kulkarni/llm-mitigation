@@ -1,0 +1,586 @@
+# AI Detection Platform - .gitignore
+
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ================================
+# Environment & Configuration
+# ================================
+.env
+.env.local
+.env.production
+.env.staging
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ================================
+# IDE & Editors
+# ================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ================================
+# Jupyter Notebooks
+# ================================
+.ipynb_checkpoints
+*.ipynb
+
+# ================================
+# Machine Learning & AI Models
+# ================================
+# Model files (too large for git)
+*.pth
+*.pt
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.onnx
+*.pb
+*.tflite
+
+# Model checkpoints
+checkpoints/
+models/
+weights/
+saved_models/
+
+# Hugging Face cache
+.cache/
+transformers_cache/
+
+# ================================
+# Data Files
+# ================================
+# Datasets (usually too large)
+data/
+datasets/
+*.csv
+*.json
+*.parquet
+*.feather
+
+# Temporary files created by the app
+temp_*.mp4
+temp_*.jpg
+temp_*.png
+temp_*.jpeg
+temp_*.avi
+temp_*.mov
+temp_*.mkv
+
+# Upload directories
+uploads/
+temp/
+tmp/
+
+# ================================
+# Logs & Monitoring
+# ================================
+*.log
+logs/
+log/
+*.out
+*.err
+
+# ================================
+# Flask Specific
+# ================================
+instance/
+.webassets-cache
+.flask_session
+
+# ================================
+# Streamlit Specific
+# ================================
+.streamlit/
+*.streamlit/
+
+# ================================
+# Database
+# ================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ================================
+# Testing
+# ================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# ================================
+# Documentation
+# ================================
+docs/_build/
+.readthedocs.yml
+
+# ================================
+# Node.js & JavaScript
+# ================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Grunt intermediate storage
+.grunt
+
+# Bower dependency directory
+bower_components
+
+# node-waf configuration
+.lock-wscript
+
+# Compiled binary addons
+build/Release
+
+# Dependency directories
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+out
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# ================================
+# Package managers
+# ================================
+pip-log.txt
+pip-delete-this-directory.txt
+.pip-cache/
+
+# ================================
+# Security & Secrets
+# ================================
+# API keys and secrets
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+secrets.json
+credentials.json
+config.json
+auth.json
+
+# MongoDB connection strings (if in separate files)
+mongodb_uri.txt
+connection_string.txt
+database_url.txt
+
+# JWT secrets
+jwt_secret.txt
+jwt_private_key.txt
+jwt_public_key.txt
+
+# OAuth & Authentication
+oauth_config.json
+client_secrets.json
+service_account.json
+firebase_config.json
+
+# Cloud provider credentials
+aws_credentials
+gcp_credentials.json
+azure_credentials.json
+
+# SSH keys
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+known_hosts
+
+# SSL/TLS certificates
+*.csr
+*.der
+*.p7b
+*.p7c
+*.p7r
+*.spc
+
+# Password files
+passwords.txt
+.htpasswd
+.passwd
+
+# Session files
+.session
+sessions/
+flask_session/
+
+# Ngrok auth token
+.ngrok2/
+ngrok.yml
+
+# API tokens and keys (common patterns)
+*_token.txt
+*_key.txt
+*_secret.txt
+*_password.txt
+*_credentials.txt
+
+# Stripe keys
+stripe_*.txt
+
+# SendGrid keys
+sendgrid_*.txt
+
+# Twilio credentials
+twilio_*.txt
+
+# OpenAI API keys
+openai_*.txt
+
+# Hugging Face tokens
+hf_token.txt
+huggingface_token.txt
+
+# ================================
+# System Files
+# ================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ================================
+# Backup Files
+# ================================
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+
+# ================================
+# Ngrok
+# ================================
+ngrok
+ngrok.exe
+*.ngrok
+
+# ================================
+# Docker (if used)
+# ================================
+Dockerfile.prod
+docker-compose.override.yml
+.dockerignore
+
+# ================================
+# Cloud & Deployment
+# ================================
+.vercel
+.netlify
+.aws/
+.gcp/
+.azure/
+
+# ================================
+# Project Specific - AI Detection Platform
+# ================================
+# Sample files for testing (keep structure, ignore content)
+sample_*.mp4
+sample_*.jpg
+sample_*.png
+sample_*.jpeg
+sample_*.avi
+sample_*.mov
+sample_*.mkv
+sample_*.webm
+sample_*.gif
+sample_*.bmp
+sample_*.tiff
+test_*.mp4
+test_*.jpg
+test_*.png
+test_*.jpeg
+test_*.avi
+test_*.mov
+test_*.mkv
+
+# User uploaded content
+user_uploads/
+uploads/
+analysis_results/
+detection_results/
+processed_files/
+
+# AI model outputs
+predictions/
+inference_results/
+model_outputs/
+
+# Performance profiling
+*.prof
+*.profile
+
+# Streamlit specific cache and config
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# Flask session and instance files
+instance/
+flask_session/
+
+# MongoDB dumps
+*.bson
+mongo_dump/
+db_backup/
+
+# Ngrok configuration and logs
+ngrok.log
+ngrok.yml
+.ngrok2/
+
+# Python compiled bytecode (project specific)
+ai-detection-webapp/__pycache__/
+components/__pycache__/
+
+# Temporary analysis files (created by the AI models)
+temp_face.mp4
+temp_video.mp4
+temp_image.jpg
+temp_image.png
+temp_image.jpeg
+
+# User session data
+user_sessions/
+session_data/
+
+# Analytics and metrics
+analytics_data/
+metrics/
+usage_stats/
+
+# Error logs and debugging
+error_logs/
+debug_output/
+crash_reports/
+
+# Model fine-tuning data
+training_data/
+validation_data/
+fine_tuning/
+
+# API rate limiting data
+rate_limit_cache/
+api_usage/
+
+# Backup files specific to this project
+*.backup.py
+*.old.py
+*_backup.json
+*_old.json
+
+# ================================
+# OS Generated
+# ================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ================================
+# IDE & Development Tools (Extended)
+# ================================
+# Kiro IDE
+.kiro/
+*.kiro
+
+# Cursor IDE
+.cursor/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# ================================
+# Additional Sensitive Data
+# ================================
+# Email configurations
+smtp_config.json
+email_credentials.json
+
+# Payment processing
+payment_config.json
+stripe_config.json
+paypal_config.json
+
+# Social media API keys
+twitter_api.json
+facebook_api.json
+google_api.json
+
+# Monitoring and analytics
+sentry_dsn.txt
+mixpanel_token.txt
+google_analytics.json
+
+# Webhook secrets
+webhook_secrets.json
+github_webhook_secret.txt
+
+# License keys
+license.key
+activation.key
+product.key
+
+# ================================
+# Keep Important Files
+# ================================
+# Force include important config templates
+!.env.example
+!config.example.json
+!README.md
+!requirements.txt
+!setup.py
+!pyproject.toml
+!package.json
+!package-lock.json
