@@ -497,7 +497,7 @@ def show_login_page():
                 email = st.text_input("Email or Username", placeholder="Enter your email or username")
                 password = st.text_input("Password", type="password", placeholder="Enter your password")
                 
-                login_btn = st.form_submit_button("Login", width="stretch")
+                login_btn = st.form_submit_button("Login")
                 
                 if login_btn:
                     if email and password:
@@ -534,7 +534,7 @@ def show_signup_page():
                 password = st.text_input("Password", type="password", placeholder="Create a strong password")
                 confirm_password = st.text_input("Confirm Password", type="password", placeholder="Confirm your password")
                 
-                signup_btn = st.form_submit_button("Create Account", width="stretch")
+                signup_btn = st.form_submit_button("Create Account")
             
             # Handle form submission outside the form
             if signup_btn:
@@ -627,7 +627,7 @@ def show_dashboard_page():
             fig.update_traces(textposition='inside', textinfo='percent+label')
             fig.update_layout(height=400)
             
-            st.plotly_chart(fig, width="stretch")
+            st.plotly_chart(fig, use_container_width=True)
         else:
             st.info("No detection data available yet. Start using the models to see your analytics!")
             
@@ -649,7 +649,7 @@ def show_dashboard_page():
             fig.update_traces(textposition='inside', textinfo='label')
             fig.update_layout(height=400)
             
-            st.plotly_chart(fig, width="stretch")
+            st.plotly_chart(fig, use_container_width=True)
     
     with col2:
         st.markdown("### Recent Detections")
@@ -658,7 +658,7 @@ def show_dashboard_page():
             # Convert to DataFrame for display
             import pandas as pd
             recent_df = pd.DataFrame(recent_detections)
-            st.dataframe(recent_df, width="stretch")
+            st.dataframe(recent_df, use_container_width=True)
         else:
             st.info("No recent detections found. Start analyzing content to see results here!")
         
@@ -697,7 +697,7 @@ def show_models_page():
         
         col1, col2 = st.columns([3, 1])
         with col2:
-            if st.button("Analyze Text", key="analyze_text", width="stretch"):
+            if st.button("Analyze Text", key="analyze_text", use_container_width=True):
                 if text_input.strip():
                     start_time = time.time()
                     with st.spinner("Analyzing text with AI detection model..."):
@@ -744,10 +744,10 @@ def show_models_page():
             col1, col2 = st.columns([2, 1])
             
             with col1:
-                st.image(uploaded_image, caption="Uploaded Image", width="stretch")
+                st.image(uploaded_image, caption="Uploaded Image", use_column_width=True)
             
             with col2:
-                if st.button("Analyze Image", key="analyze_image", width="stretch"):
+                if st.button("Analyze Image", key="analyze_image", use_container_width=True):
                     start_time = time.time()
                     with st.spinner("Analyzing image with AI detection model..."):
                         # Prepare file for API
@@ -808,7 +808,7 @@ def show_models_page():
                     ["Face-based Detection", "Content-based Detection"]
                 )
                 
-                if st.button("Analyze Video", key="analyze_video", width="stretch"):
+                if st.button("Analyze Video", key="analyze_video", use_container_width=True):
                     start_time = time.time()
                     with st.spinner("Analyzing video... This may take a few minutes."):
                         # Prepare file for API
@@ -1006,9 +1006,9 @@ def show_access_token_validation():
         
         col1, col2 = st.columns([1, 1])
         with col1:
-            validate_btn = st.form_submit_button("Validate Token", width="stretch")
+            validate_btn = st.form_submit_button("Validate Token")
         with col2:
-            back_btn = st.form_submit_button("Back to Dashboard", width="stretch")
+            back_btn = st.form_submit_button("Back to Dashboard")
     
     # Handle form submissions outside the form
     if validate_btn:

@@ -62,7 +62,7 @@ def detect_ai_generated_video_facenet(video_path, threshold=10.0):
         score = frame_fake_score(feature)
         scores.append(score)
     avg_score = np.mean(scores)
-    return {"average_score": float(avg_score), "is_ai_generated": avg_score > threshold}
+    return {"average_score": float(avg_score), "is_ai_generated": bool(avg_score > threshold)}
 
 
 # ===============================
@@ -160,7 +160,7 @@ def detect_ai_generated_image(image_path, threshold=10.0):
         
         return {
             "fake_score": float(score),
-            "is_ai_generated": is_ai_generated,
+            "is_ai_generated": bool(is_ai_generated),
             "threshold": threshold
         }
     except Exception as e:
